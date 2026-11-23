@@ -3627,5 +3627,309 @@
   },
   "marketHashName": "StatTrak™ Music Kit | Starjunk 95, Industrial Sunset Memories",
   "slug": "stattraktm-music-kit-starjunk-95-industrial-sunset-memories"
+ },
+ {
+  "id": "music_kit-105",
+  "name": "Kit de música | ALLEYCVT & LEVEL UP, BELIEVE",
+  "description": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>ALLEYCVT y LEVEL UP se unen en «BELIEVE», un temazo de bajos sin tregua con drops lo bastante bestias como para hacer temblar el servidor entero.",
+  "def_index": "105",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/alleycvt_01_png.png",
+  "original": {
+   "name": "alleycvt_01",
+   "image_inventory": "econ/music_kits/alleycvt_01"
+  },
+  "marketHashName": "Music Kit | ALLEYCVT & LEVEL UP, BELIEVE",
+  "slug": "music-kit-alleycvt-level-up-believe"
+ },
+ {
+  "id": "music_kit-105_st",
+  "name": "Kit de música de StatTrak™ | ALLEYCVT & LEVEL UP, BELIEVE",
+  "description": "<span style='color:#99ccff;'>Este artículo cuenta con el dispositivo StatTrak™, el cual registra ciertas estadísticas cuando lo equipa su propietario.</span><br/><br/><span style='color:#cf6a32;'>Este artículo registra las veces en las que se es Jugador Más Valioso en competitivo oficial.</span><br/><br/>Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>ALLEYCVT y LEVEL UP se unen en «BELIEVE», un temazo de bajos sin tregua con drops lo bastante bestias como para hacer temblar el servidor entero.",
+  "def_index": "105",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/alleycvt_01_png.png",
+  "original": {
+   "name": "alleycvt_01",
+   "image_inventory": "econ/music_kits/alleycvt_01"
+  },
+  "marketHashName": "StatTrak™ Music Kit | ALLEYCVT & LEVEL UP, BELIEVE",
+  "slug": "stattraktm-music-kit-alleycvt-level-up-believe"
+ },
+ {
+  "id": "music_kit-106",
+  "name": "Kit de música | Arcando & Pirapus, Ultrasound",
+  "description": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>De la mano de Arcando y Pirapus, «Ultrasound» es un tema vertiginoso de drum and bass que mantiene la tensión desde el primer contacto hasta la última víctima de la partida.",
+  "def_index": "106",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/arcando_01_png.png",
+  "original": {
+   "name": "arcando_01",
+   "image_inventory": "econ/music_kits/arcando_01"
+  },
+  "marketHashName": "Music Kit | Arcando & Pirapus, Ultrasound",
+  "slug": "music-kit-arcando-pirapus-ultrasound"
+ },
+ {
+  "id": "music_kit-106_st",
+  "name": "Kit de música de StatTrak™ | Arcando & Pirapus, Ultrasound",
+  "description": "<span style='color:#99ccff;'>Este artículo cuenta con el dispositivo StatTrak™, el cual registra ciertas estadísticas cuando lo equipa su propietario.</span><br/><br/><span style='color:#cf6a32;'>Este artículo registra las veces en las que se es Jugador Más Valioso en competitivo oficial.</span><br/><br/>Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>De la mano de Arcando y Pirapus, «Ultrasound» es un tema vertiginoso de drum and bass que mantiene la tensión desde el primer contacto hasta la última víctima de la partida.",
+  "def_index": "106",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/arcando_01_png.png",
+  "original": {
+   "name": "arcando_01",
+   "image_inventory": "econ/music_kits/arcando_01"
+  },
+  "marketHashName": "StatTrak™ Music Kit | Arcando & Pirapus, Ultrasound",
+  "slug": "stattraktm-music-kit-arcando-pirapus-ultrasound"
+ },
+ {
+  "id": "music_kit-107",
+  "name": "Kit de música | DJ DIESEL & Hairitage, BANG YOUR HEAD",
+  "description": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>Cuando DJ DIESEL, alias Shaquille O'Neal, se junta con el peso pesado del bajo, Hairitage, el resultado es «BANG YOUR HEAD», un temazo de dubstep perfecto para los disparos a la cabeza.",
+  "def_index": "107",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/djdiesel_01_png.png",
+  "original": {
+   "name": "djdiesel_01",
+   "image_inventory": "econ/music_kits/djdiesel_01"
+  },
+  "marketHashName": "Music Kit | DJ DIESEL & Hairitage, BANG YOUR HEAD",
+  "slug": "music-kit-dj-diesel-hairitage-bang-your-head"
+ },
+ {
+  "id": "music_kit-107_st",
+  "name": "Kit de música de StatTrak™ | DJ DIESEL & Hairitage, BANG YOUR HEAD",
+  "description": "<span style='color:#99ccff;'>Este artículo cuenta con el dispositivo StatTrak™, el cual registra ciertas estadísticas cuando lo equipa su propietario.</span><br/><br/><span style='color:#cf6a32;'>Este artículo registra las veces en las que se es Jugador Más Valioso en competitivo oficial.</span><br/><br/>Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>Cuando DJ DIESEL, alias Shaquille O'Neal, se junta con el peso pesado del bajo, Hairitage, el resultado es «BANG YOUR HEAD», un temazo de dubstep perfecto para los disparos a la cabeza.",
+  "def_index": "107",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/djdiesel_01_png.png",
+  "original": {
+   "name": "djdiesel_01",
+   "image_inventory": "econ/music_kits/djdiesel_01"
+  },
+  "marketHashName": "StatTrak™ Music Kit | DJ DIESEL & Hairitage, BANG YOUR HEAD",
+  "slug": "stattraktm-music-kit-dj-diesel-hairitage-bang-your-head"
+ },
+ {
+  "id": "music_kit-108",
+  "name": "Kit de música | F.O.O.L, Criminals",
+  "description": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>El equipo terrorista por fin tiene su tema principal. Una banda sonora oscura, cinematográfica y cargada de synthwave, «Criminals», de F.O.O.L para cada ofensiva.",
+  "def_index": "108",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/fool_01_png.png",
+  "original": {
+   "name": "fool_01",
+   "image_inventory": "econ/music_kits/fool_01"
+  },
+  "marketHashName": "Music Kit | F.O.O.L, Criminals",
+  "slug": "music-kit-f-o-o-l-criminals"
+ },
+ {
+  "id": "music_kit-108_st",
+  "name": "Kit de música de StatTrak™ | F.O.O.L, Criminals",
+  "description": "<span style='color:#99ccff;'>Este artículo cuenta con el dispositivo StatTrak™, el cual registra ciertas estadísticas cuando lo equipa su propietario.</span><br/><br/><span style='color:#cf6a32;'>Este artículo registra las veces en las que se es Jugador Más Valioso en competitivo oficial.</span><br/><br/>Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>El equipo terrorista por fin tiene su tema principal. Una banda sonora oscura, cinematográfica y cargada de synthwave, «Criminals», de F.O.O.L para cada ofensiva.",
+  "def_index": "108",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/fool_01_png.png",
+  "original": {
+   "name": "fool_01",
+   "image_inventory": "econ/music_kits/fool_01"
+  },
+  "marketHashName": "StatTrak™ Music Kit | F.O.O.L, Criminals",
+  "slug": "stattraktm-music-kit-f-o-o-l-criminals"
+ },
+ {
+  "id": "music_kit-109",
+  "name": "Kit de música | Noisestorm, Crab Rave",
+  "description": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>Lanzado el 1 de abril (el día de las bromas) de 2018, «Crab Rave», de Noisestorm se abrió paso hasta convertirse en todo un mito de internet. Gana la ronda y corre la voz: el equipo enemigo ha pasado a la historia.",
+  "def_index": "109",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/noisestorm_01_png.png",
+  "original": {
+   "name": "noisestorm_01",
+   "image_inventory": "econ/music_kits/noisestorm_01"
+  },
+  "marketHashName": "Music Kit | Noisestorm, Crab Rave",
+  "slug": "music-kit-noisestorm-crab-rave"
+ },
+ {
+  "id": "music_kit-109_st",
+  "name": "Kit de música de StatTrak™ | Noisestorm, Crab Rave",
+  "description": "<span style='color:#99ccff;'>Este artículo cuenta con el dispositivo StatTrak™, el cual registra ciertas estadísticas cuando lo equipa su propietario.</span><br/><br/><span style='color:#cf6a32;'>Este artículo registra las veces en las que se es Jugador Más Valioso en competitivo oficial.</span><br/><br/>Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>Lanzado el 1 de abril (el día de las bromas) de 2018, «Crab Rave», de Noisestorm se abrió paso hasta convertirse en todo un mito de internet. Gana la ronda y corre la voz: el equipo enemigo ha pasado a la historia.",
+  "def_index": "109",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/noisestorm_01_png.png",
+  "original": {
+   "name": "noisestorm_01",
+   "image_inventory": "econ/music_kits/noisestorm_01"
+  },
+  "marketHashName": "StatTrak™ Music Kit | Noisestorm, Crab Rave",
+  "slug": "stattraktm-music-kit-noisestorm-crab-rave"
+ },
+ {
+  "id": "music_kit-110",
+  "name": "Kit de música | Pegboard Nerds, Disconnected",
+  "description": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>«Disconnected» de Pegboard Nerds, un clásico indiscutible de Monstercat, lleva más de una década reventando altavoces. Esta vez, los que se desconectan son los del equipo rival.",
+  "def_index": "110",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/pegboardnerds_01_png.png",
+  "original": {
+   "name": "pegboardnerds_01",
+   "image_inventory": "econ/music_kits/pegboardnerds_01"
+  },
+  "marketHashName": "Music Kit | Pegboard Nerds, Disconnected",
+  "slug": "music-kit-pegboard-nerds-disconnected"
+ },
+ {
+  "id": "music_kit-110_st",
+  "name": "Kit de música de StatTrak™ | Pegboard Nerds, Disconnected",
+  "description": "<span style='color:#99ccff;'>Este artículo cuenta con el dispositivo StatTrak™, el cual registra ciertas estadísticas cuando lo equipa su propietario.</span><br/><br/><span style='color:#cf6a32;'>Este artículo registra las veces en las que se es Jugador Más Valioso en competitivo oficial.</span><br/><br/>Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>«Disconnected» de Pegboard Nerds, un clásico indiscutible de Monstercat, lleva más de una década reventando altavoces. Esta vez, los que se desconectan son los del equipo rival.",
+  "def_index": "110",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/pegboardnerds_01_png.png",
+  "original": {
+   "name": "pegboardnerds_01",
+   "image_inventory": "econ/music_kits/pegboardnerds_01"
+  },
+  "marketHashName": "StatTrak™ Music Kit | Pegboard Nerds, Disconnected",
+  "slug": "stattraktm-music-kit-pegboard-nerds-disconnected"
+ },
+ {
+  "id": "music_kit-111",
+  "name": "Kit de música | Tristam & Braken, Flight",
+  "description": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>«Flight», de Tristam & Braken, es pura nostalgia que suena tan bien hoy como cuando se lanzó originalmente en 2013.",
+  "def_index": "111",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/tristam_braken_01_png.png",
+  "original": {
+   "name": "tristam_braken_01",
+   "image_inventory": "econ/music_kits/tristam_braken_01"
+  },
+  "marketHashName": "Music Kit | Tristam & Braken, Flight",
+  "slug": "music-kit-tristam-braken-flight"
+ },
+ {
+  "id": "music_kit-111_st",
+  "name": "Kit de música de StatTrak™ | Tristam & Braken, Flight",
+  "description": "<span style='color:#99ccff;'>Este artículo cuenta con el dispositivo StatTrak™, el cual registra ciertas estadísticas cuando lo equipa su propietario.</span><br/><br/><span style='color:#cf6a32;'>Este artículo registra las veces en las que se es Jugador Más Valioso en competitivo oficial.</span><br/><br/>Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>«Flight», de Tristam & Braken, es pura nostalgia que suena tan bien hoy como cuando se lanzó originalmente en 2013.",
+  "def_index": "111",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/tristam_braken_01_png.png",
+  "original": {
+   "name": "tristam_braken_01",
+   "image_inventory": "econ/music_kits/tristam_braken_01"
+  },
+  "marketHashName": "StatTrak™ Music Kit | Tristam & Braken, Flight",
+  "slug": "stattraktm-music-kit-tristam-braken-flight"
+ },
+ {
+  "id": "music_kit-112",
+  "name": "Kit de música | Vicetone & Cozi Zuehlsdorff, Nevada",
+  "description": "Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>Hay canciones que te transportan directo al pasado, y «Nevada» de Vicetone es toda una dosis de 2016 que se disfruta mejor celebrando una victoria.",
+  "def_index": "112",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/vicetone_01_png.png",
+  "original": {
+   "name": "vicetone_01",
+   "image_inventory": "econ/music_kits/vicetone_01"
+  },
+  "marketHashName": "Music Kit | Vicetone & Cozi Zuehlsdorff, Nevada",
+  "slug": "music-kit-vicetone-cozi-zuehlsdorff-nevada"
+ },
+ {
+  "id": "music_kit-112_st",
+  "name": "Kit de música de StatTrak™ | Vicetone & Cozi Zuehlsdorff, Nevada",
+  "description": "<span style='color:#99ccff;'>Este artículo cuenta con el dispositivo StatTrak™, el cual registra ciertas estadísticas cuando lo equipa su propietario.</span><br/><br/><span style='color:#cf6a32;'>Este artículo registra las veces en las que se es Jugador Más Valioso en competitivo oficial.</span><br/><br/>Este kit reemplazará toda la música del juego y se puede compartir con cualquier compañero de partida. También incluye un himno que escucharán todos los presentes cuando seas nombrado Jugador Más Valioso de la ronda.\\n\\nEl kit reemplaza la siguiente música:\\n- Menú principal\\n- Inicio y fin de ronda\\n- Objetivo del mapa\\n- Advertencia de diez segundos\\n- Cámara de muerte<br/><br/>Hay canciones que te transportan directo al pasado, y «Nevada» de Vicetone es toda una dosis de 2016 que se disfruta mejor celebrando una victoria.",
+  "def_index": "112",
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "de grado alto",
+   "color": "#4b69ff"
+  },
+  "exclusive": false,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/music_kits/vicetone_01_png.png",
+  "original": {
+   "name": "vicetone_01",
+   "image_inventory": "econ/music_kits/vicetone_01"
+  },
+  "marketHashName": "StatTrak™ Music Kit | Vicetone & Cozi Zuehlsdorff, Nevada",
+  "slug": "stattraktm-music-kit-vicetone-cozi-zuehlsdorff-nevada"
  }
 ]
