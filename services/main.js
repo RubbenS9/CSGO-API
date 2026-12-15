@@ -63,7 +63,7 @@ export const loadItemsGame = async () => {
 
     await axios
         .get(
-            "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/refs/heads/main/static/default_generated.json"
+            "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/refs/heads/main/public/api/default_generated.json"
         )
         .then(data => {
             state.itemsGame.alternate_icons2.weapon_icons = data.data
@@ -854,7 +854,7 @@ export const getManifestId = async () => {
 
 export const getImagesJsonSha = async () => {
     return axios
-        .get("https://api.github.com/repos/ByMykel/counter-strike-image-tracker/contents/static/images.json")
+        .get("https://api.github.com/repos/ByMykel/counter-strike-image-tracker/contents/public/api/images.json")
         .then(response => {
             return response.data.sha;
         })
