@@ -51,7 +51,7 @@
   "id": "tool-5",
   "name": "Chicken Egg",
   "description": null,
-  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/pets/chicken_egg_png.png",
+  "image": "https://cdn.steamstatic.com/apps/730/icons/econ/pets/chicken_egg.f44dd05ee70b9cf68e2cf49e8b8c48d14ad6ccfb.png",
   "def_index": "4948",
   "original": {
    "image_inventory": "econ/pets/chicken_egg"
